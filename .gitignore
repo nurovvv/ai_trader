@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+models/*.zip
+logs/
+data/*.csv
+backtest/*.csv
+backtest/*.png
+*.egg-info/
+venv/
+.venv/
